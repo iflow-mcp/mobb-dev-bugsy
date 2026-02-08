@@ -1,5 +1,5 @@
 {
-  "name": "mobbdev",
+  "name": "@iflow-mcp/mobb-dev-bugsy",
   "version": "1.2.4",
   "description": "Automated secure code remediation tool",
   "repository": "git+https://github.com/mobb-dev/bugsy.git",
@@ -37,8 +37,6 @@
     "lint": "eslint --cache --max-warnings 0 --ignore-path .eslintignore --ext .ts,.tsx,.jsx,.graphql .",
     "lint:fix": "eslint --fix --cache --max-warnings 0 --ignore-path .eslintignore --ext .js,.ts,.tsx,.jsx,.graphql . && prettier --write \"src/**/*.graphql\"",
     "lint:fix:files": "eslint --fix --cache --max-warnings 0 --ignore-path .eslintignore --ext .js,.ts,.tsx,.jsx,.graphql",
-    "prepack": "dotenv-vault pull production .env && pnpm build",
-    "dev:mcp": "pnpm run build && node dist/index.mjs mcp",
     "debug:mcp": "pnpm run build && node dist/index.mjs mcp --debug",
     "generate": "pnpm run env -- graphql-codegen -r dotenv/config --config client_codegen.ts",
     "test:e2e": "cd ./__e2e__ && npm i && npm run test",
@@ -46,7 +44,7 @@
     "test:e2e:mcp:ci": "pnpm run build && cd ./__e2e__ && npm i && npm run test:mcp"
   },
   "bin": {
-    "mobbdev": "bin/cli.mjs"
+    "iflow-mcp-mobb-dev-bugsy": "bin/cli.mjs"
   },
   "author": "",
   "license": "MIT",
